@@ -243,6 +243,42 @@ body {
   text-align: center;
 }
 
+.wechat-dialog {
+  box-sizing: border-box;
+  width: min(300px, calc(100% - 32px));
+  padding: 10px;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgb(0 0 0 / 20%);
+}
+
+.wechat-dialog::backdrop {
+  background: rgb(0 0 0 / 40%);
+}
+
+.wechat-dialog img {
+  display: block;
+  width: 100%;
+  max-height: calc(100vh - 64px);
+  object-fit: contain;
+}
+
+.wechat-dialog button {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #f4f4f4;
+  color: #272727;
+  font: inherit;
+  font-size: 24px;
+  cursor: pointer;
+}
+
 .profile-photo {
   width: 37%;
   padding: 2.5%;

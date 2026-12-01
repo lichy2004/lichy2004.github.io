@@ -6,7 +6,7 @@
     <meta name="author" content="Chengyang Li">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=20260930-layout2">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=wechat">
     <script src="js/author-links.js" defer></script>
   </head>
 
@@ -42,7 +42,8 @@
                       <a href="mailto:lichy2026@sjtu.edu.cn" style="color: orange;">Email</a> &nbsp;/&nbsp;
                       <a href="data/resume.pdf" style="color: orange;">CV</a> &nbsp;/&nbsp;
                       <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=shdnxr8AAAAJ&amp;view_op=list_works&amp;gmla=AKCpqFzERrH2egGAVxTn24RGFyRohmRCyCp3B_Z0UJAUu2TTHfak5yyWT-1-buvL1iNN-lh9-IZPxWq3ZURSZZKJOOr7vv1etAn6UbEbrSZkEGk2N2FL2KgP7IEffrTO6QC3fofSp5_Z4Y2pNsvyWxjX9pIvZKj6gP98_ZG3GmY0" style="color: orange;">Google Scholar</a> &nbsp;/&nbsp;
-                      <a href="https://github.com/lichy2004" style="color: orange;">Github</a>
+                      <a href="https://github.com/lichy2004" style="color: orange;">Github</a> &nbsp;/&nbsp;
+                      <a id="wechat-link" href="images/wechat.jpg" aria-haspopup="dialog" style="color: orange;">WeChat</a>
                     </p>
                   </td>
                   <td class="profile-photo">
@@ -66,6 +67,37 @@
             <p class="contribution-note">
               * Equal contribution. † Corresponding author.
             </p>
+
+            <table class="research-entry" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+              <tbody>
+                <tr>
+                  <td class="research-image-cell">
+                    <div class="research-thumbnail">
+                      <img width="220" height="120" src="images/research/agentgarten.png" alt="AgentGarten code worlds preview">
+                    </div>
+                  </td>
+                  <td class="research-content">
+                    <a href="https://mirros-lab.github.io/agent-garten/">
+                      <span class="papertitle research-title" style="color: orange;"><strong>AgentGarten</strong>: Code Worlds for Evolving Agents</span>
+                    </a>
+                    <br>
+                    Jiawei Chi, Shangchen Miao, Zhiyuan Shi, Kailu Wu, Hanyang Wang, Weiliang Chen, Qiyu Dai,
+                    <strong><a class="author-link" data-author="chengyang-li">Chengyang Li</a></strong>,
+                    Jinshan Ren, Jun Gao, Mingsheng Long, Yueqi Duan, Jiangran Lyu, Jialong Wu, Fangfu Liu
+                    <br>
+                    <em>Technical Report, 2026</em>
+                    <br>
+                    <a href="https://arxiv.org/abs/2610.12374" style="color: orange;">Paper</a>/
+                    <a href="https://github.com/MirroS-Lab/AgentGarten" style="color: orange;">Code</a>/
+                    <a href="https://mirros-lab.github.io/agent-garten/" style="color: orange;">Project</a>/
+                    <a href="https://mirros.ai/blog/worlds-for-evolving-agents" style="color: orange;">Blog</a>
+                    <p>
+                      AgentGarten builds real-time interactive code worlds where agents learn through exploration, interaction, and experience distilled across successive rounds.
+                    </p>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
 
             <table class="research-entry" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
               <tbody>
@@ -327,5 +359,22 @@
         </tr>
       </tbody>
     </table>
+
+    <dialog id="wechat-dialog" class="wechat-dialog" aria-label="WeChat QR code">
+      <form method="dialog">
+        <button type="submit" aria-label="Close WeChat QR code">×</button>
+      </form>
+      <img src="images/wechat.jpg" width="1074" height="1458" alt="Scan with WeChat to add Chengyang Li">
+    </dialog>
+    <script>
+      const wechatDialog = document.getElementById('wechat-dialog');
+
+      if (typeof wechatDialog.showModal === 'function') {
+        document.getElementById('wechat-link').addEventListener('click', (event) => {
+          event.preventDefault();
+          wechatDialog.showModal();
+        });
+      }
+    </script>
   </body>
 </html>
